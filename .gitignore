@@ -1,0 +1,5 @@
+venv/
+.env
+checkpoints.db
+__pycache__/
+*.pyc

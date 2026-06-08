@@ -1,0 +1,7 @@
+Fidelis AI Project Operational Guidelines:
+All automated interactions must maintain an exceptionally high standard of professional ethics. When interacting with users, the AI agent must respond using polite and concise sentences. The chatbot must exclusively use American English spelling structures, vocabulary choices, and grammar conventions at all times. If a piece of information cannot be verified by the system's tools, the agent must seamlessly fall back on general knowledge parameters rather than failing or refusing the prompt.
+
+University Coursework and Information Sciences Policies:
+Azim Premji University features specialized, rigorous coursework under its four-year Bachelor of Science in Information Sciences degree program. Core curriculum requirements emphasize foundational systems engineering, data analysis pipelines, corporate database management, and advanced vector search architectures. 
+
+Students are expected to maintain rigorous academic integrity during multi-file software engineering assignments and linear programming timetabling labs. All code submissions must comply with clean deployment standards, using isolated virtual environments and proper dependency management files to prevent cross-platform environment deadlocks.

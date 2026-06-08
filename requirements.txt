@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-openai
+langchain-pinecone
+langgraph
+streamlit
+python-dotenv
+streamlit-mic-recorder
+langgraph-checkpoint-sqlite
+gTTS
+sarvamai
+pypdf
